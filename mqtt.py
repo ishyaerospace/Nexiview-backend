@@ -2,7 +2,7 @@ import paho.mqtt.client as mqtt
 from database import write_temperature, write_tds
 
 #MQTT broker settings
-MQTT_BROKER = "localhost"
+MQTT_BROKER = "192.168.0.18"
 MQTT_PORT = 1883
 
 #MQTT topics to subscribe to 

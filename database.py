@@ -3,7 +3,7 @@ from config import TOKEN
 import json
 
 
-INFLUX_URL = "http://localhost:8181"
+INFLUX_URL = "http://192.168.0.18:8181"
 DATABASE = "sensors"
 TEMPERATURE_CACHE = "temperature_cache.json"
 TDS_CACHE = "tds_cache.json"
