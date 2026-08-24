@@ -1,2 +1,5 @@
 influxdb-client
 requests
+fastapi
+uvicorn
+paho-mqtt
